@@ -1,5 +1,7 @@
 This is a description of the design used for MLOps in Toto.
 
+![](https://github.com/nicolasances/guides/img/toto-design-mlops/flow.png)
+
 # The process
 ## Model Design
 In the Model Design phase, I'm analyzing the data (mostly in notebooks), doing basic experimentation with ML algorithms and figuring out how to frame the solution to my problem. 
