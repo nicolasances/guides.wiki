@@ -1,6 +1,6 @@
 This is a description of the design used for MLOps in Toto.
 
-![](https://github.com/nicolasances/guides/img/toto-design-mlops/flow.png)
+![Image](https://github.com/nicolasances/guides/img/toto-design-mlops/flow.png)
 
 # The process
 ## Model Design
