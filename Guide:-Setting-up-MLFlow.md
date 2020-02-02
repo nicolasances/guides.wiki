@@ -1,7 +1,9 @@
 Setting up MLFlow, backed by Google Storage and SQL services.
 
 ##### Table of Contents  
-[Setting up a MySQL on Google SQL](#sql)
+1. [Setting up a MySQL on Google SQL](#sql)
+2. [MLFlow on a Google Compute instance](#vm)
+3. [MLFlow on Docker](#docker)
 
 An MLflow tracking server has two components for storage: a **backend store** and an **artifact store**.<br/>
 As an **artifact store** we're going to use a Google Storage bucket. <br/>
@@ -22,6 +24,7 @@ Next, go to the `Users` tab and create a new user & password for MLFlow to conne
 
 Finally in the `Databases` tab, create the database for MLFlow. 
 
+<a name="vm"></a>
 ## MLFlow on a Google Compute instance
 Installing MLFlow on a Google-hosted VM with CentOS 8. 
 
@@ -63,6 +66,8 @@ You can then start MLFlow server:
 ```
 sh start.sh
 ```
+
+<a name="docker"></a>
 ## MLFlow on Docker
 I'm using the `continuumio/miniconda3` distribution of miniconda. 
 
