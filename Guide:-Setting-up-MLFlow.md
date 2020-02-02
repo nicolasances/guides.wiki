@@ -59,3 +59,32 @@ You can then start MLFlow server:
 ```
 sh start.sh
 ```
+## MLFlow on Docker
+I'm using the `continuumio/miniconda3` distribution of miniconda. 
+
+I created a Dockerfile like this: 
+```
+FROM continuumio/miniconda3
+
+RUN mkdir /keys
+
+RUN conda update -n base -c defaults conda
+
+RUN conda install -y -c conda-forge mlflow
+RUN conda install -y -c conda-forge google-cloud-storage
+RUN conda install -y -c conda-forge mysqlclient
+
+CMD mlflow server --backend-store-uri mysql://<user>:<pswd>@<ip>:3306/mlflowdb --default-artifact-root gs://<bucket>/<optional folder> --host 0.0.0.0
+```
+The `/keys` folder will contain the `GOOGLE_APPLICATION_CREDENTIAL` key (json file) downloaded from Google Storage and containing the credentials to access the storage account. 
+
+There's no real need to setup a conda environment here, since I'm inside of a container. 
+
+To run the container, I have to: 
+* Mount the volume containing my google key file (json)
+* Set the `GOOGLE_APPLICATION_CREDENTIAL` environment variable
+
+```
+docker run -d -p 5000:5000 -v /keys:/keys -e GOOGLE_APPLICATION_CREDENTIALS=/keys/toto-files-dev-b4a8f84bc2d6.json --name mlflow <image-name that I built>
+```
+Done!
