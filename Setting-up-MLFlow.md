@@ -1,5 +1,23 @@
 Setting up MLFlow, backed by Google Storage and SQL services.
 
+An MLflow tracking server has two components for storage: a **backend store** and an **artifact store**.<br/>
+As an **artifact store** we're going to use a Google Storage bucket. <br/>
+As a **backend store** we're going to use a Google SQL MySQL
+
+## Setting up a MySQL on Google SQL
+First, create a **new MySQL instance** on GCP. This is just the service instance, you'll create the database in a sec. 
+
+Once the instance is created (it takes some minutes), you'll have to **create a user**, **enable ingress connections** by enabling IP addresses. 
+
+In the tab `Connections`, make sure the *Public IP* setting is **activated**.<br/>
+You need to **authorize a specific IP address to connect to the DB**. That is done by clicking the `Add network` button: just give it a name and write the IP address of the client that is going to connect: 
+* If your connecting from a Google compute instance, put the **public** IP address of that VM
+* In case of Docker??? 
+
+Next, go to the `Users` tab and create a new user & password for MLFlow to connect to the DB. 
+
+Finally in the `Databases` tab, create the database for MLFlow. 
+
 ## MLFlow on a Google Compute instance
 Installing MLFlow on a Google-hosted VM with CentOS 8. 
 
