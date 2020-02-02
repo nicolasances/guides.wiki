@@ -1,9 +1,13 @@
 Setting up MLFlow, backed by Google Storage and SQL services.
 
+##### Table of Contents  
+[Setting up a MySQL on Google SQL](#sql)
+
 An MLflow tracking server has two components for storage: a **backend store** and an **artifact store**.<br/>
 As an **artifact store** we're going to use a Google Storage bucket. <br/>
 As a **backend store** we're going to use a Google SQL MySQL
 
+<a name="sql"/>
 ## Setting up a MySQL on Google SQL
 First, create a **new MySQL instance** on GCP. This is just the service instance, you'll create the database in a sec. 
 
