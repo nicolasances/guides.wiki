@@ -49,7 +49,7 @@ Once that is done, get the json key from the Google Storage buckets and put it i
 
 Then create a script to start MLFlow:
 ```
-mlflow server --backend-store-uri mysql://<user>:<pswd>@<ip>:<port>/<db name> --default-artifact-root gs://<bucket name>/<folder (optional)> --host 0.0.0.0
+mlflow server --backend-store-uri mysql://<user>:<pswd>@<ip>:3306/<db name> --default-artifact-root gs://<bucket name>/<folder (optional)> --host 0.0.0.0
 ```
 You can then start MLFlow server: 
 ```
