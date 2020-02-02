@@ -27,6 +27,12 @@ yum install -y wget
 wget https://repo.anaconda.com/archive/Anaconda3-2019.10-Linux-x86_64.sh
 sh Anaconda3-2019.10-Linux-x86_64.sh
 ```
+
+To make sure that Anaconda is added to `PATH`, make sure to run this command: 
+```
+source ~/.bashrc
+```
+
 Once Anaconda is setup, start creating a conda environment and then installing the key packages:
 * MLFlow
 * Google Cloud Storage - used to be able to connect to Google Storage buckets
