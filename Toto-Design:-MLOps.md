@@ -11,8 +11,9 @@ The output of this phase is usually:
 * The choice of the **best algorithm** for my problem, along with its hyperparameters
 * *Sometimes* labeled data: in some cases I might start my problem with unlabeled data that I'll have to manually label. This means that I will have, at the end of the Model Design phase, a set of labeled data (not necessarily all my data, maybe just a subset of the full dataset)
 
+In the case of labeled data **WHAT SHOULD I DO?**
+
 ## Model Engineering
-![Image](https://github.com/nicolasances/guides/blob/master/img/toto-design-mlops/model-engineering.png)
 I'm then re-engineering the feature engineering and the training into one or more Docker containers.
 
 Note that the feature engineering is **performed on labeled data**, not on unlabeled. <br/>
