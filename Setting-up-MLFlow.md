@@ -46,6 +46,10 @@ conda install -c conda-forge google-cloud-storage
 conda install -c conda-forge mysqlclient
 ```
 Once that is done, get the json key from the Google Storage buckets and put it in a folder on the VM. That key will be used to connect to the buckets where MLFlow is going to store the artifacts.
+Then set the **env variable** that points to the credentials json file: 
+```
+export GOOGLE_APPLICATION_CREDENTIALS=/path-to-json-file
+``` 
 
 Then create a script to start MLFlow:
 ```
