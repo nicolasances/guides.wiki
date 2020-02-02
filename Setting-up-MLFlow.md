@@ -1,5 +1,3 @@
-# Setting up MLFlow
-
 Setting up MLFlow, backed by Google Storage and SQL services.
 
 ## MLFlow on a Google Compute instance
