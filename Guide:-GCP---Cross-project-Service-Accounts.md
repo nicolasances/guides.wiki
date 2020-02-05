@@ -16,12 +16,12 @@ pluto@gmail.com:
 We want pluto's VM to be able to access pippo's storage bucket.
 
 The key steps are the following: <br/>
-pluto@gmail.com: 
-1.1. create a Service Account for the VM: *plutodev@sbu-asd-255409.iam.gserviceaccount.com*
-1.2. download the Service Account's file: *sa.json*
+1. pluto@gmail.com: 
+* create a Service Account for the VM: *plutodev@sbu-asd-255409.iam.gserviceaccount.com*
+* download the Service Account's file: *sa.json*
 
-pippo@gmail.com
-2. use `gsutil defacl` command to authorize that Service Account on pippo's storage buckets
+2. pippo@gmail.com
+* use `gsutil defacl` command to authorize that Service Account on pippo's storage buckets
 
 ## 1. Create the Service Account
 In `pluto@gmail.com` Cloud Console, create a new Service Account and **store the json file**. 
