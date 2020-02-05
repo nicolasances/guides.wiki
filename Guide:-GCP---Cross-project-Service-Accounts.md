@@ -1,5 +1,7 @@
 This guide explains how to access GCP services of a project (A) with a Service Account created in another project (B), even belonging to different Google Accounts. 
 
+This guide is based on the GCP documentation for cross-project access to resources: https://cloud.google.com/dataprep/docs/concepts/gcs-buckets
+
 Let's consider that we have 2 Google Accounts: 
 * Account 1 : pippo@gmail.com - Has a Storage bucket
 * Account 2 : pluto@gmail.com - Has a VM that wants to access pippo's bucket
