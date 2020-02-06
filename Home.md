@@ -6,6 +6,7 @@ This is just a collection of guides and architecture design of things easily for
 
 ## Guides
 Guides of anything ranging from Cloud services setup to platforms setup. <br/>
+
 **GCP guides**: guides on Google Cloud Platform services <br/>
 **ML guides**: guides on tooling and practices related to Machine Learning
 
