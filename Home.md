@@ -1,4 +1,8 @@
-![Image](https://github.com/nicolasances/guides/blob/master/img/favicon.ico = 24x24) Welcome to the guides wiki!
+<br/>
+<img src="https://github.com/nicolasances/guides/blob/master/img/favicon.ico" alt="Welcome!" width="48" height="48" align="left"/>
+Welcome to the Toto Guides wiki!<br/>
+This is just a collection of guides and architecture design of things easily forgotten!
+<br/><br/>
 
 ## Guides
 * [GCP: Service Accounts setup for cross-project authorization](https://github.com/nicolasances/guides/wiki/Guide:-GCP---Cross-project-Service-Accounts)
