@@ -5,6 +5,10 @@ This is just a collection of guides and architecture design of things easily for
 <br/><br/>
 
 ## Guides
+Guides of anything ranging from Cloud services setup to platforms setup. <br/>
+**GCP guides**: guides on Google Cloud Platform services 
+**ML guides**: guides on tooling and practices related to Machine Learning
+
 * [GCP: Service Accounts setup for cross-project authorization](https://github.com/nicolasances/guides/wiki/Guide:-GCP---Cross-project-Service-Accounts)
 
 
