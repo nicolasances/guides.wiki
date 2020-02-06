@@ -15,3 +15,11 @@ The first step is the **feature engineering**. <br/>
 The model is going to load the last `n` months, where `n` is the number of months that are required for the feature engineering (the features are built looking `n` months back). <br/>
 Once loaded it will engineer the features **only for the labeled month**<br/>
 Those features will be **stored on a bucket** for the training step. 
+
+The second step is the **training**. <br/>
+That step is pretty straightforward: 
+ * load the features from the bucket
+ * train 
+
+Use MLOps tooling to track the training and the new version of the model (which includes the features it trained on).
+
