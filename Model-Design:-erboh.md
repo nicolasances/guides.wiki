@@ -10,3 +10,8 @@ The model will **ignore the event** if all the data of the month hasn't been lab
 To understand if the month is all labeled, it's going to **query the /expenses API**.
 
 If all the data of the month has been labeled, the model will consider that month valid and will **start the retraining**. 
+
+The first step is the **feature engineering**. <br/>
+The model is going to load the last `n` months, where `n` is the number of months that are required for the training. <br/>
+Once loaded it will engineer the features **only for the labeled month**<br/>
+Those features will be **stored on a bucket** for the training step. 
