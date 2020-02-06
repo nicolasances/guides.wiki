@@ -12,6 +12,6 @@ To understand if the month is all labeled, it's going to **query the /expenses A
 If all the data of the month has been labeled, the model will consider that month valid and will **start the retraining**. 
 
 The first step is the **feature engineering**. <br/>
-The model is going to load the last `n` months, where `n` is the number of months that are required for the training. <br/>
+The model is going to load the last `n` months, where `n` is the number of months that are required for the feature engineering (the features are built looking `n` months back). <br/>
 Once loaded it will engineer the features **only for the labeled month**<br/>
 Those features will be **stored on a bucket** for the training step. 
