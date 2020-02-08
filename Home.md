@@ -13,5 +13,4 @@ Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 * [GCP: Cross-project access to **buckets**](https://github.com/nicolasances/guides/wiki/Guide:-GCP---Cross-project-Service-Accounts)
 * [GCP: Cross-project access to **pub-sub**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-PubSub)
 
-
 * [ML: Setting up of MLFlow](https://github.com/nicolasances/guides/wiki/Guide:-Setting-up-MLFlow)
