@@ -1,5 +1,6 @@
 This is a page to define the design of the `erboh` Model. <br/>
 The `erboh` model classifies expenses as *monthly* expenses based on the historical data (looking at the time series and finding expenses that have some repetitive pattern)
+<br/><br/>
 
 <img src="https://github.com/nicolasances/guides/blob/master/img/toto-erboh/erboh.png" width="50%" align='left' />
 
