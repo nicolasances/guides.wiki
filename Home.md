@@ -10,7 +10,7 @@ Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 **GCP guides**: guides on Google Cloud Platform services <br/>
 **ML guides**: guides on tooling and practices related to Machine Learning
 
-* [GCP: Service Accounts setup for cross-project authorization](https://github.com/nicolasances/guides/wiki/Guide:-GCP---Cross-project-Service-Accounts)
+* [GCP: Service Accounts setup for cross-project **bucket** authorization](https://github.com/nicolasances/guides/wiki/Guide:-GCP---Cross-project-Service-Accounts)
 
 
 * [ML: Setting up of MLFlow](https://github.com/nicolasances/guides/wiki/Guide:-Setting-up-MLFlow)
