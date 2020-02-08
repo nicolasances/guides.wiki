@@ -1,0 +1,1 @@
+This guide explains how to setup cross-project access to pub-sub
