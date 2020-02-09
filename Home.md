@@ -8,7 +8,7 @@ This is just a collection of guides and architecture design of things easily for
 Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 
 **GCP guides**: guides on Google Cloud Platform services
-* [GCP: Cross-project access to **buckets**](https://github.com/nicolasances/guides/wiki/Guide:-GCP---Cross-project-Service-Accounts)
+* [GCP: Cross-project access to **buckets**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-buckets)
 * [GCP: Cross-project access to **pub-sub**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-PubSub)
 
 **ML guides**: guides on tooling and practices related to Machine Learning
