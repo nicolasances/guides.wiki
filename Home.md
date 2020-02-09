@@ -13,3 +13,8 @@ Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 
 **ML guides**: guides on tooling and practices related to Machine Learning
 * [ML: Setting up of MLFlow](https://github.com/nicolasances/guides/wiki/Guide:-Setting-up-MLFlow)
+
+## Models
+Here the documentation of my ML models: 
+
+* [Model - `erboh`](https://github.com/nicolasances/guides/wiki/Model-Design:-erboh)
