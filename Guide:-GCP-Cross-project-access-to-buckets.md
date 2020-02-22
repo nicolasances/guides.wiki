@@ -23,7 +23,7 @@ The key steps are the following: <br/>
 * download the Service Account's file: *sa.json*
 
 2. pippo@gmail.com
-* use `gsutil defacl` command to authorize that Service Account on pippo's storage buckets
+* use `gsutil acl` command to authorize that Service Account on pippo's storage buckets
 
 ## 1. Create the Service Account
 In `pluto@gmail.com` Cloud Console, create a new Service Account and **store the json file**. 
