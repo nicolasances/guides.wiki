@@ -46,7 +46,7 @@ gcloud config set project pippo-files
 
 Now give pluto's Service Account the permissions to access pippo's Storage Bucket
 ```
-gsutil defacl ch -u plutodev@sbu-asd-255409.iam.gserviceaccount.com:OWNER gs://sticazzi
+gsutil acl ch -u plutodev@sbu-asd-255409.iam.gserviceaccount.com:O gs://<bucket name>
 ``` 
 That's it, now pluto's Service Account *plutodev@sbu-asd-255409.iam.gserviceaccount.com* will have access to pippo's Storage Bucket! 
 
