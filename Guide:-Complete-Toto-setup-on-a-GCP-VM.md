@@ -16,6 +16,8 @@ Go on your **DNS** and **update** the totodev record to point to this newly crea
 ## Setup toto on the VM
 Open the console and connect to the VM: 
 > gcloud auth login
+
 This will trigger the login process. <br/>
 After that you'll have to configure the project settings.
+
 > gcloud config set <project-name>
