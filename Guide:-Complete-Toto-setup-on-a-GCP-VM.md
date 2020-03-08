@@ -27,3 +27,7 @@ Then set the compute region:
 
 > gcloud config set region europe-west1
 > gcloud config set compute/zone europe-west1-b
+
+Then login the VM to start the toto setup
+
+> gcloud compute ssh <vm name>
