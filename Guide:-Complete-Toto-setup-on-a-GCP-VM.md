@@ -12,3 +12,10 @@ Create a new Google Project.
 Create a new CentOS 8 VM and login through SSH. <br/>
 Once done, create a new **static IP address** and assign it to the newly created VM. <br/>
 Go on your **DNS** and **update** the totodev record to point to this newly created IP address
+
+## Setup toto on the VM
+Open the console and connect to the VM: 
+> gcloud auth login
+This will trigger the login process. <br/>
+After that you'll have to configure the project settings.
+> gcloud config set <project-name>
