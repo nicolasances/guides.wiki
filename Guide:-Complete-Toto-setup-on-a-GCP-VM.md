@@ -3,19 +3,19 @@ This guide will define how to create a complete new setup on a **new Google acco
 #### New Google Account & GCP activation
 The first step is pretty easy: create a new Google account and activate GCP, then go to the [Google Developer Console](https://console.developers.google.com/) and activate the GCP account. Once that is done, log on the [Google Cloud Console](https://console.cloud.google.com/) and create a new Google Project. 
 
-> Create a Google Account
-> Activate GCP
-> Create a new GCP Project
+> Create a Google Account <br/>
+> Activate GCP <br/>
+> Create a new GCP Project <br/>
 
 #### Configure GCP resources
 Here you will create a new VM, get a static IP address, assign it to the VM, set the DNS record, create a Service Account for the microservices that are going to run on the VM, add it to a Service Accounts repo.
 
-> Create a VM: CentOS 8
-> Create a static IP address and assign it to the VM
-> Update the domain DNS record to point to that address
-> Create a Service account and download the JSON file
-> Save the JSON file to a Git repo (e.g. bitbucket)
-> Start the VM and log in through SSH
+> Create a VM: CentOS 8 <br/>
+> Create a static IP address and assign it to the VM <br/>
+> Update the domain DNS record to point to that address <br/>
+> Create a Service account and download the JSON file <br/>
+> Save the JSON file to a Git repo (e.g. bitbucket) <br/>
+> Start the VM and log in through SSH <br/>
 
 Note that the **naming convention** for the JSON file of the Service Account is `toto-microservice-<env>.json`. For example `toto-microservice.dev.json`. 
 
@@ -28,16 +28,17 @@ You'll have to use that git repo when starting up Toto.
 ## Setup toto on the VM
 Here you will log in the VM and start the configuration of Toto. 
 
-> gcloud auth login
-> gcloud config set project [project-name]
-> gcloud config set region europe-west1
-> gcloud config set compute/zone europe-west1-b
-> gcloud compute ssh <vm name>
+> gcloud auth login <br/>
+> gcloud config set project [project-name] <br/>
+> gcloud config set region europe-west1 <br/>
+> gcloud config set compute/zone europe-west1-b <br/>
+> gcloud compute ssh <vm name> <br/>
 
 Then start the configuration of Toto: 
 
-> sudo su
-> yum install -y git
-> git clone https://github.com/nicolasances/toto-environment-setup.git
-> cd toto-environment-setup
-> init.sh
+> sudo su <br/>
+> yum install -y git <br/>
+> git clone https://github.com/nicolasances/toto-environment-setup.git <br/>
+> cd toto-environment-setup <br/>
+> init.sh <br/>
+
