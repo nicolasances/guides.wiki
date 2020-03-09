@@ -43,4 +43,4 @@ git clone https://github.com/nicolasances/toto-environment-setup.git
 cd toto-environment-setup 
 init.sh
 ```
-When you're prompted for the ***Service Account Git Repo*** put the full URL of the Git Repo where the `toto-microservice-<env>.json` is stored.
+When you're prompted for the **Service Account Git Repo** put the full URL of the Git Repo where the `toto-microservice-<env>.json` is stored.
