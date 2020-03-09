@@ -28,17 +28,20 @@ You'll have to use that git repo when starting up Toto.
 ## Setup toto on the VM
 Here you will log in the VM and start the configuration of Toto. 
 
-> gcloud auth login <br/>
-> gcloud config set project [project-name] <br/>
-> gcloud config set region europe-west1 <br/>
-> gcloud config set compute/zone europe-west1-b <br/>
-> gcloud compute ssh <vm name> <br/>
+```
+gcloud auth login
+gcloud config set project [project-name] 
+gcloud config set region europe-west1 
+gcloud config set compute/zone europe-west1-b
+gcloud compute ssh <vm name> 
+```
 
 Then start the configuration of Toto: 
 
-> sudo su <br/>
-> yum install -y git <br/>
-> git clone https://github.com/nicolasances/toto-environment-setup.git <br/>
-> cd toto-environment-setup <br/>
-> init.sh <br/>
-
+```
+sudo su 
+yum install -y git 
+git clone https://github.com/nicolasances/toto-environment-setup.git 
+cd toto-environment-setup 
+init.sh
+```
