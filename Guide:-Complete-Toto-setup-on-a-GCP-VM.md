@@ -19,6 +19,15 @@ Here you will create a new VM, get a static IP address, assign it to the VM, set
 
 Note that the **naming convention** for the JSON file of the Service Account is `toto-microservice-<env>.json`. For example `toto-microservice.dev.json`. 
 
+Now you'll need to **authorize** the Service Account to use:
+* PubSub
+* Storage
+
+Do do that:
+> Make sure the PubSub API is activated on the newly created GCP account <br/>
+> Go the the GCP project that holds the PubSub topics, go to IAM and add the newly created Service Account email and authorize it as a PubSub Admin
+> 
+
 ##### Putting the service account on a Git repo
 In case you don't have it: 
 * Create a git repo named `toto-service-account-<env>` on your Git provider (e.g. [Bitbucket](https://bitbucket.org/))
