@@ -1,48 +1,37 @@
 This guide will define how to create a complete new setup on a **new Google account** and a **new GCP VM**.
 
-## New Google Account & GCP activation
-The first step is pretty easy: create a new Google account and activate GCP. 
+#### New Google Account & GCP activation
+The first step is pretty easy: create a new Google account and activate GCP, then go to the [Google Developer Console](https://console.developers.google.com/) and activate the GCP account. Once that is done, log on the [Google Cloud Console](https://console.cloud.google.com/) and create a new Google Project. 
 
-Go to the [Google Developer Console](https://console.developers.google.com/) and activate the GCP account. <br/>
-Once that is done, log on the [Google Cloud Console](https://console.cloud.google.com/).
+> Create a Google Account
+> Activate GCP
+> Create a new GCP Project
 
-Create a new Google Project. 
+#### Configure GCP resources
+Here you will create a new VM, get a static IP address, assign it to the VM, set the DNS record, create a Service Account for the microservices that are going to run on the VM, add it to a Service Accounts repo.
 
-## Configure GCP resources
-#### Create a VM
-Create a new CentOS 8 VM and login through SSH. <br/>
-#### Create a static IP address
-Once done, create a new **static IP address** and assign it to the newly created VM. <br/>
-#### Update the DNS record
-Go on your **DNS** and **update** the totodev record to point to this newly created IP address
-#### Create a Service Account
-Go on **IAM > Create a service account**<br/>
-Call it `toto-ms-dev` (the name doesn't really matter)<br/>
-Create a **JSON key** and download it. <br/>
+> Create a VM: CentOS 8
+> Create a static IP address and assign it to the VM
+> Update the domain DNS record to point to that address
+> Create a Service account and download the JSON file
+> Save the JSON file to a Git repo (e.g. bitbucket)
+> Start the VM and log in through SSH
 
-**VERY IMPORTANT!**<br/>
-**Rename** the JSON file to `toto-microservice-dev.json` . 
+Note that the **naming convention** for the JSON file of the Service Account is `toto-microservice-<env>.json`. For example `toto-microservice.dev.json`. 
 
-Upload the `toto-microservice-dev.json` to [Bitbucket](https://bitbucket.org/)<br/>
-In case you don't have it, you'll have to create an account, create a repository called `toto-service-account-dev` and upload there the file.
+##### Putting the service account on a Git repo
+In case you don't have it: 
+* Create a git repo named `toto-service-account-<env>` on your Git provider (e.g. [Bitbucket](https://bitbucket.org/))
+* Upload the `toto-microservice-<env>.json` file to the created Git repo
+You'll have to use that git repo when starting up Toto. 
 
 ## Setup toto on the VM
-Open the console and connect to the VM: 
+Here you will log in the VM and start the configuration of Toto. 
 
 > gcloud auth login
-
-This will trigger the login process. <br/>
-After that you'll have to configure the project settings.
-
 > gcloud config set project [project-name]
-
-Then set the compute region: 
-
 > gcloud config set region europe-west1
 > gcloud config set compute/zone europe-west1-b
-
-Then login the VM to start the toto setup
-
 > gcloud compute ssh <vm name>
 
 Then start the configuration of Toto: 
