@@ -21,6 +21,8 @@ Note that that Service Account's json key file, will reference to pippo's projec
 ## Authorizing pippo's SA to pluto's topic
 In pluto's GCP console and project, create a new IAM identity with pippo's SA and authorize it to publish messages on pluto's topics. 
 
+You can do that by giving the Service Account the role "PubSub Admin"
+
 ## Activate pippo's pubsub APIs
 The **most important** step: you need to activate **pippo**'s pubsub API on his project. 
 
