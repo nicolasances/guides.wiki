@@ -47,5 +47,5 @@ When you're prompted for the **Service Account Git Repo** put the full URL of th
 
 Good! You're now free to run: 
 ```
-curl -X POST  http://localhots:9999/setup -H 'Content-Type: application/json' -d '{"dataDumpCron": "0 */3 * * *"}'
+curl -X POST  http://localhost:9999/setup -H 'Content-Type: application/json' -d '{"dataDumpCron": "0 */3 * * *"}'
 ```
