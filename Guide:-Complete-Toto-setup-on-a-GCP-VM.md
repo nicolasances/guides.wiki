@@ -35,9 +35,7 @@ gcloud config set region europe-west1
 gcloud config set compute/zone europe-west1-b
 gcloud compute ssh <vm name> 
 ```
-
 Then start the configuration of Toto: 
-
 ```
 sudo su 
 yum install -y git 
@@ -45,3 +43,4 @@ git clone https://github.com/nicolasances/toto-environment-setup.git
 cd toto-environment-setup 
 init.sh
 ```
+When you're prompted for the ***Service Account Git Repo*** put the full URL of the Git Repo where the `toto-microservice-<env>.json` is stored.
