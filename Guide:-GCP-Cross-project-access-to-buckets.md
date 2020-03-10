@@ -24,6 +24,7 @@ The key steps are the following: <br/>
 
 2. pippo@gmail.com
 * use `gsutil acl` command to authorize that Service Account on pippo's storage buckets
+* use the IAM to authorize pluto's Service Account on Storage
 
 ## 1. Create the Service Account
 In `pluto@gmail.com` Cloud Console, create a new Service Account and **store the json file**. 
@@ -48,6 +49,9 @@ Now give pluto's Service Account the permissions to access pippo's Storage Bucke
 ```
 gsutil acl ch -u plutodev@sbu-asd-255409.iam.gserviceaccount.com:O gs://<bucket name>
 ``` 
+Now you also need to authorize pluto's Service Account in pippo's IAM: 
+> Add plutodev@sbu-asd-255409.iam.gserviceaccount.com as a Storage Admin on pippo's IAM
+
 That's it, now pluto's Service Account *plutodev@sbu-asd-255409.iam.gserviceaccount.com* will have access to pippo's Storage Bucket! 
 
 ## Example of accessing the storage bucket (python)
