@@ -34,7 +34,7 @@ Here you will log in the VM and start the configuration of Toto.
 
 ```
 gcloud auth login
-gcloud config set project [project-name] 
+gcloud config set project [project-id] 
 gcloud config set compute/region europe-west1 
 gcloud config set compute/zone europe-west1-b
 gcloud compute ssh <vm name> 
