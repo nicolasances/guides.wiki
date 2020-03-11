@@ -7,6 +7,9 @@ This is just a collection of guides and architecture design of things easily for
 ## Guides
 Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 
+**Toto guides**: guides on different aspects of Toto
+* [Setup Toto on a GCP VM](https://github.com/nicolasances/guides/wiki/Guide:-Complete-Toto-setup-on-a-GCP-VM)
+
 **GCP guides**: guides on Google Cloud Platform services
 * [GCP: Cross-project access to **buckets**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-buckets)
 * [GCP: Cross-project access to **pub-sub**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-PubSub)
