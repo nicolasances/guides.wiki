@@ -11,11 +11,11 @@ Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 * [Setup Toto on a GCP VM](https://github.com/nicolasances/guides/wiki/Guide:-Complete-Toto-setup-on-a-GCP-VM)
 
 **GCP guides**: guides on Google Cloud Platform services
-* [GCP: Cross-project access to **buckets**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-buckets)
-* [GCP: Cross-project access to **pub-sub**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-PubSub)
+* [Cross-project access to **GCP Buckets**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-buckets)
+* [Cross-project access to **GCP PubSub**](https://github.com/nicolasances/guides/wiki/Guide:-GCP-Cross-project-access-to-PubSub)
 
 **ML guides**: guides on tooling and practices related to Machine Learning
-* [ML: Setting up of MLFlow](https://github.com/nicolasances/guides/wiki/Guide:-Setting-up-MLFlow)
+* [Setting up of MLFlow](https://github.com/nicolasances/guides/wiki/Guide:-Setting-up-MLFlow)
 
 ## Models
 Here the documentation of my ML models: 
