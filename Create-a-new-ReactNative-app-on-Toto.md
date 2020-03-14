@@ -19,7 +19,13 @@ You're now going to setup the basics:
 #### 2.1 App.js
 In the `App.js` file add `toto-react-components`: it holds the basic classes needed for a Toto layout.
 ```
+import React, {Component} from 'react';
+import {Platform, View, StyleSheet, AppState, StatusBar} from 'react-native';
+import { createStackNavigator, createAppContainer } from 'react-navigation';
+
 import TRC from 'toto-react-components';
+
+import user from './js/User';
 ```
 After that create the Navigation: 
 ```
@@ -39,7 +45,22 @@ const AppNavigator = createStackNavigator({
 
 const AppContainer = createAppContainer(AppNavigator);
 ```
-#### 2.2 HomeScreen.js
+#### 2.2 User.js
+Create the file `User.js` with this content: 
+```
+class User {
+
+  setUserInfo(userInfo) {
+
+    this.userInfo = userInfo;
+
+  }
+
+}
+
+export default new User();
+```
+#### 2.3 HomeScreen.js
 Create a `HomeScreen.js` file: it will contain your first screen (home).
 ```
 import React, {Component} from 'react';
