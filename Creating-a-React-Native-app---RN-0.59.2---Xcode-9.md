@@ -24,7 +24,7 @@ On top of that (for compatibility) you need to install other libraries as well:
 npm install --save toto-react-components
 npm install --save moment
 ```
-Note that the versions are pretty important, cause there's a lot of incompatibility issues that come from using the wrong version.
+
 By adding the following line in any .js file, you'll be able to start using TotoReactComponents!
 ``` 
 import TRC from 'toto-react-components';
