@@ -4,9 +4,10 @@ This guide shows the steps to create a new React Native app for Toto.
 To do that follow these steps: 
 > create a new app folder
 
-Run the following command 
+Run the following command. <br/>
+Note: it's **important** to use **version 0.59.2**, otherwise an upgrade of XCode will be needed! 
 ```
-react-native init <name of the app>
+react-native init <name of the app> --version 0.59.2
 ```
 Now your project has been created! 
 
