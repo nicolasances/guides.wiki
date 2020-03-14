@@ -53,6 +53,7 @@ Finally, **import the npm libraries** that are needed for the basic Toto Setup:
 npm install --save toto-react-components
 npm install --save react-navigation 
 npm install --save react-native-gesture-handler
+npm install --save moment
 ```
 **IMPORTANT: make sure you have version 1.3.0 of react-native-gesture-hander** or the Build will break (not finding React/RCTRootContentView.h): 
 ```
