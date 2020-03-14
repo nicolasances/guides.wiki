@@ -59,7 +59,9 @@ npm install --save moment
 npm install --save react-native-google-signin
 npm install --save react-native-screens
 ```
-**IMPORTANT: make sure you have version 1.3.0 of react-native-gesture-hander** or the Build will break (not finding React/RCTRootContentView.h): 
+**IMPORTANT: make sure you have**: 
+* version **1.3.0** of react-native-gesture-hander or the Build will break (not finding React/RCTRootContentView.h)
+* version **1.2.2** of react-native-google-signin or the Build will break (multiple errors)
 
 Now it's the time to **LINK LIBRARIES**! <br/>
 Link the following libraries: 
@@ -67,6 +69,11 @@ Link the following libraries:
 * react-native-google-signin
 
 To do that: 
+* Link from shell: 
+```
+react-native link react-native-gesture-handler
+react-native link react-native-google-signin
+```
 * Open XCode
 * Copy the file `RNGestureHandler.xcodeproj` (that you find under `<AppFolder>/node_modules/react-native-gesture-handler/ios/`) to Xcode in the `Libraries` folder.
 * In XCode, in the project, go to the tab `Build phases > Link Binary with Libraries` and add (button `+`) the `libRNGestureHandler.a`
