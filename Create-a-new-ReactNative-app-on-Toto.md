@@ -1,6 +1,7 @@
 This guide shows the steps to create a new React Native app for Toto.
 
 ### 1. Create a new React Native project
+#### 1.1 Project
 To do that follow these steps: 
 > create a new app folder
 
@@ -48,18 +49,24 @@ Then, from the shell run
 ```
 pod install 
 ```
-Finally, **import the npm libraries** that are needed for the basic Toto Setup: 
+#### 1.1 NPM & Library linking
+Now, **import the npm libraries** that are needed for the basic Toto Setup: 
 ```
 npm install --save toto-react-components
 npm install --save react-navigation 
 npm install --save react-native-gesture-handler
 npm install --save moment
+npm install --save react-native-google-signin
+npm install --save react-native-screens
 ```
 **IMPORTANT: make sure you have version 1.3.0 of react-native-gesture-hander** or the Build will break (not finding React/RCTRootContentView.h): 
-```
-"react-native-gesture-handler": "^1.3.0"
-```
-Once that is done, you'll need to open XCode and link the react-native-gesture-handler RN...xcodeproj to the xcode project (which includes the Link Binary with Libraries in Build Phases). Do that by following the following steps: 
+
+Now it's the time to **LINK LIBRARIES**! <br/>
+Link the following libraries: 
+* react-native-gesture-handler
+* react-native-google-signin
+
+To do that: 
 * Open XCode
 * Copy the file `RNGestureHandler.xcodeproj` (that you find under `<AppFolder>/node_modules/react-native-gesture-handler/ios/`) to Xcode in the `Libraries` folder.
 * In XCode, in the project, go to the tab `Build phases > Link Binary with Libraries` and add (button `+`) the `libRNGestureHandler.a`
