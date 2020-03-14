@@ -11,6 +11,43 @@ react-native init <name of the app> --version 0.59.2
 ```
 Now your project has been created! 
 
+Now you need to configure **CocoaPods**: 
+> Create a PodFile called `PodFile` in the `ios` folder
+
+The PodFile should contain the following (replace with your project name): 
+```
+# Uncomment the next line to define a global platform for your project
+# platform :ios, '9.0'
+
+target 'TotoML' do
+    # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
+    # use_frameworks!
+  
+    # Pods for TotoML
+    pod 'GoogleSignIn', '~> 4.4.0'
+  
+    target 'TotoML-tvOSTests' do
+      inherit! :search_paths
+      # Pods for testing
+    end
+  
+    target 'TotoMLTests' do
+      inherit! :search_paths
+      # Pods for testing
+    end
+  
+  end
+  
+  target 'TotoML-tvOS' do
+    # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
+    # use_frameworks!
+  
+  end
+```
+Then, from the shell run 
+```
+pod install 
+```
 ### 2. Setup of the Basics
 You're now going to setup the basics: 
 * Basic views
