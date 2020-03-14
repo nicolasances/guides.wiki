@@ -15,9 +15,12 @@ npm install --save react-navigation@2.18.3
 Follow this [tutorial](https://reactnavigation.org/docs/2.x/getting-started) to integrate a very basic navigation (home screen) in the app. <br/>
 If you run it, everything should be fine.
 
-Ok, now install `toto-react-components`: that's just a bunch of visual libraries and styles useful to keep the same style across Toto apps.
+Ok, now install `toto-react-components`: that's just a bunch of visual libraries and styles useful to keep the same style across Toto apps. <br/>
+On top of that (for compatibility) you need to install other libraries as well: 
 ```
 npm install --save toto-react-components
+npm install --save react-native-google-signin
+npm install --save moment
 ```
 By adding the following line in any .js file, you'll be able to start using TotoReactComponents!
 ``` 
