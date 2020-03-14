@@ -48,6 +48,22 @@ Then, from the shell run
 ```
 pod install 
 ```
+Finally, **import the npm libraries** that are needed for the basic Toto Setup: 
+```
+npm install --save toto-react-components
+npm install --save react-navigation 
+npm install --save react-native-gesture-handler
+```
+**IMPORTANT: make sure you have version 1.3.0 of react-native-gesture-hander** or the Build will break (not finding React/RCTRootContentView.h): 
+```
+"react-native-gesture-handler": "^1.3.0"
+```
+Once that is done, you'll need to open XCode and link the react-native-gesture-handler RN...xcodeproj to the xcode project (which includes the Link Binary with Libraries in Build Phases). Do that by following the following steps: 
+* Open XCode
+* Copy the file `RNGestureHandler.xcodeproj` (that you find under `<AppFolder>/node_modules/react-native-gesture-handler/ios/`) to Xcode in the `Libraries` folder.
+* In XCode, in the project, go to the tab `Build phases > Link Binary with Libraries` and add (button `+`) the `libRNGestureHandler.a`
+
+
 ### 2. Setup of the Basics
 You're now going to setup the basics: 
 * Basic views
