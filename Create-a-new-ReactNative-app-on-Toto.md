@@ -16,11 +16,7 @@ Follow this [tutorial](https://reactnavigation.org/docs/2.x/getting-started) to 
 If you run it, everything should be fine.
 
 Now we're going to install Google Sign in. <br/> 
-That's a bit longer. Start by installing the package. Use version **1.2.2** cause that is compatible with the Google SignIn SDK **version 4.4.0** that is the one that is compatible with Xcode 9. 
-```
-npm install --save react-native-google-signin@1.2.2
-```
-That done, create a `PodFile` in the `ios` folder. 
+That's a bit longer, but follow the [Install Google SignIn guide for Xcode 9 and React Native 0.59.2](https://github.com/nicolasances/guides/wiki/React-0.59.2---Xcode-9---Google-SignIn)
 
 Ok, now install `toto-react-components`: that's just a bunch of visual libraries and styles useful to keep the same style across Toto apps. <br/>
 On top of that (for compatibility) you need to install other libraries as well: 
