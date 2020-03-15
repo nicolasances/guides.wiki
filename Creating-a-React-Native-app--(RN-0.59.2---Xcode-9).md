@@ -30,5 +30,5 @@ By adding the following line in any .js file, you'll be able to start using Toto
 import TRC from 'toto-react-components';
 ```
 2. Apply the Toto Layout
-To apply the Toto Layout, these are the basics: 
-* Basic naked app
+To apply the Toto Layout, these are the basic guides that you can follow: 
+* [Basic Naked App](https://github.com/nicolasances/guides/wiki/Toto-React-Native:-Basic-app-(RN-0.59.2)): it's a guide to setup the super basics of a Toto App: a Home Screen and the App.js 
