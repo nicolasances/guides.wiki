@@ -37,3 +37,17 @@ To apply the Toto Layout, these are the basic guides that you can follow:
 ### 3. Add Google Sign in for user authentication
 To add Google SignIn, if you have followed the above steps and imported the packages and linked them in Xcode, you can follow this guide, that will help you **setup Firebase and Google SignIn**: 
 * [Setup GoogleSignIn for a iOS app](https://github.com/nicolasances/guides/wiki/Configure-Firebase-&-GoogleSignIn-for-iOS)
+
+### 4. Deploy the app
+#### iOS
+To deploy on iOS: 
+* Create the package by selecting `Product > Archive`
+* In the Archive, do `Export`, then select `Ad hoc`, then `Automatically manage signing`
+* When the package is ready, click `Export` and choose the target folder
+* Then, in `Window > Devices and Simulators` select your iPhone and deploy the **IPA** package to it! 
+
+You're done! 
+
+Some typical problems: 
+* **Signing the package**: remember to sign the package! Do that by going in `General > Signing` and by selecting the *Team*
+* **Bitcode**: sometimes you'll see some errors in the build related to bitcode incompatibility. To fix that, **turn off bitcode** by going in `Build Settings > Build Options > Enable Bitcode` and select **No**
