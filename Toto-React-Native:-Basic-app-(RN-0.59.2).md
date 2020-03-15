@@ -1,4 +1,5 @@
-This page will guide to create a **basic app**, naked, that follows the Toto Layout guidelines. 
+This page will guide to create a **basic app**, naked, that follows the Toto Layout guidelines. <br/>
+This page is part of the [Creating a React Native app](https://github.com/nicolasances/guides/wiki/Creating-a-React-Native-app--(RN-0.59.2---Xcode-9)) guide for React Native 0.59.2
 
 ## 1. App.js
 Open the `App.js` file and set the following content: 
