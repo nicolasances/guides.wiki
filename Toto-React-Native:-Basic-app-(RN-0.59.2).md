@@ -11,8 +11,12 @@ import TRC from 'toto-react-components';
 import HomeScreen from 'TotoML/js/screens/HomeScreen';
 
 const RootStack = createStackNavigator({
-  Home: HomeScreen
-  }
+    Home: HomeScreen
+  }, {
+    navigationOptions: {
+      headerTransparent: true, 
+    }
+  } 
 );
 
 export default class App extends Component {
@@ -23,7 +27,7 @@ export default class App extends Component {
 
   render() {
     return (
-      <View style={{flex: 1, marginTop: -12}}>
+      <View style={{flex: 1}}>
         <StatusBar backgroundColor={TRC.TotoTheme.theme.COLOR_THEME} />
         <RootStack />
       </View>
@@ -32,8 +36,7 @@ export default class App extends Component {
 }
 ```
 The important parts are the following: 
-* You need `StatusBar` so that you can set the background color of the status bar.
-* Even with the StatusBar set, there will be a top line that is still grey: that's why you need the `marginTop: -12` on the top View
+* It is **important** that you set the `headerTransparent: true` in the navigation options of the stack navigator: this will ensure that there is **no grey line on top of the header!**
 
 ## 2. HomeScreen.js 
 You need to create a `HomeScreen.js` file under `js/screens` that will contain the following: 
