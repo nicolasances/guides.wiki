@@ -187,3 +187,6 @@ const styles = StyleSheet.create({
 
 });
 ```
+
+and..... 
+# YOU ARE DONE!
