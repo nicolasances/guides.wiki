@@ -29,3 +29,6 @@ By adding the following line in any .js file, you'll be able to start using Toto
 ``` 
 import TRC from 'toto-react-components';
 ```
+2. Apply the Toto Layout
+To apply the Toto Layout, these are the basics: 
+* Basic naked app
