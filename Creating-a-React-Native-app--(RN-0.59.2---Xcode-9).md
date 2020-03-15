@@ -15,7 +15,7 @@ npm install --save react-navigation@2.18.3
 Follow this [tutorial](https://reactnavigation.org/docs/2.x/getting-started) to integrate a very basic navigation (home screen) in the app. <br/>
 If you run it, everything should be fine.
 
-Now we're going to install Google Sign in. <br/> 
+Now we're going to install **Google Sign in**. <br/> 
 That's a bit longer, but follow the [Install Google SignIn guide for Xcode 9 and React Native 0.59.2](https://github.com/nicolasances/guides/wiki/React-0.59.2---Xcode-9---Google-SignIn)
 
 Ok, now install `toto-react-components`: that's just a bunch of visual libraries and styles useful to keep the same style across Toto apps. <br/>
