@@ -32,3 +32,7 @@ import TRC from 'toto-react-components';
 ### 2. Apply the Toto Layout
 To apply the Toto Layout, these are the basic guides that you can follow: 
 * [Basic Naked App](https://github.com/nicolasances/guides/wiki/Toto-React-Native:-Basic-app-(RN-0.59.2)): it's a guide to setup the super basics of a Toto App: a Home Screen and the App.js 
+
+### 3. Add Google Sign in for user authentication
+To add Google SignIn, if you have followed the above steps and imported the packages and linked them in Xcode, you can follow this guide, that will help you **setup Firebase and Google SignIn**: 
+* [Setup GoogleSignIn for a iOS app](https://github.com/nicolasances/guides/wiki/Configure-Firebase-&-GoogleSignIn-for-iOS)
