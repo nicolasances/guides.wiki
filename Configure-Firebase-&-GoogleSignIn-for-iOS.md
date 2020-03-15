@@ -19,6 +19,7 @@ You're then going to **download the plist file** that is proposed by the Firebas
 
 ![Download plist](https://github.com/nicolasances/guides/blob/master/img/react-native-guides/firebase-download-plist.png)
 
+----
 ### 2. Place the GoogleService info plist
 You should have downloaded the `GoogleService-Info.plist` file from Firebase. 
 
@@ -35,3 +36,12 @@ Do that by clicking (on the project) on the **Info panel**, then **adding a URL 
 
 ![Setup URL scheme in xcode](https://github.com/nicolasances/guides/blob/master/img/react-native-guides/xcode-urlscheme.png)
 
+---- 
+### 3. Change your App.js
+Open your `App.js` file and add this line, using the `CLIENT_ID` that you have in the GoogleService-Info.plist file: 
+```
+// Client Id
+const clientId = Platform.OS == 'android' ? '209706877536-2hk1e5qg3ufsk5n1ojfv21thqkm1beuq.apps.googleusercontent.com' : '209706877536-2hk1e5qg3ufsk5n1ojfv21thqkm1beuq.apps.googleusercontent.com';
+```
+
+Once that is done, you can change your App.js file to **add all the code that takes care of the authentication**: 
