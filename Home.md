@@ -4,7 +4,7 @@ Welcome to the Toto Guides wiki!<br/>
 This is just a collection of guides and architecture design of things easily forgotten!
 <br/><br/>
 
-## Guides
+## Generic Guides
 Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 
 **Toto guides**: guides on different aspects of Toto
@@ -16,6 +16,12 @@ Guides of anything ranging from Cloud services setup to platforms setup. <br/>
 
 **ML guides**: guides on tooling and practices related to Machine Learning
 * [Setting up of MLFlow](https://github.com/nicolasances/guides/wiki/Guide:-Setting-up-MLFlow)
+
+## React Native
+These guides are all related to React Native. **Beware of the version of React Native and Xcode you're using**!!
+
+**React Native 0.59.2 & Xcode 9**: 
+* [Create a new React Native app](https://github.com/nicolasances/guides/wiki/Creating-a-React-Native-app--(RN-0.59.2---Xcode-9))
 
 ## Models
 Here the documentation of my ML models: 
