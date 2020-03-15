@@ -40,6 +40,12 @@ To add Google SignIn, if you have followed the above steps and imported the pack
 
 ### 4. Deploy the app
 #### iOS
+Create an icon for your app! <br/>
+Then: 
+ * Use a site like [MakeAppIcon](https://makeappicon.com/) to create the images in all sizes for iOS
+ * Follow [this tutorial](https://stackoverflow.com/questions/28170520/ios-how-to-set-app-icon-and-launch-images/45122603#45122603) to **set the icon in Xcode**
+ * Fix the splash screen of the app in Xcode (LaunchScreen.xib)
+
 To deploy on iOS: 
 * Create the package by selecting `Product > Archive`
 * In the Archive, do `Export`, then select `Ad hoc`, then `Automatically manage signing`
