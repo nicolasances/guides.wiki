@@ -34,3 +34,63 @@ export default class App extends Component {
 The important parts are the following: 
 * You need `StatusBar` so that you can set the background color of the status bar.
 * Even with the StatusBar set, there will be a top line that is still grey: that's why you need the `marginTop: -12` on the top View
+
+## 2. HomeScreen.js 
+You need to create a `HomeScreen.js` file under `js/screens` that will contain the following: 
+```
+import React, {Component} from 'react';
+import {StyleSheet, Text, View} from 'react-native';
+import TRC from 'toto-react-components';
+
+export default class HomeScreen extends Component<Props> {
+
+    // Define the Navigation options
+    static navigationOptions = ({navigation}) => {
+
+      return {
+        headerTitle: <TRC.TotoTitleBar
+                        title='Toto ML Models'
+                        color={TRC.TotoTheme.theme.COLOR_THEME}
+                        titleColor={TRC.TotoTheme.theme.COLOR_TEXT}
+                        />
+      }
+    }
+
+  /**
+   * Constructor of the Home Screen
+   */
+  constructor(props) {
+    super(props);
+
+    this.state = {
+    }
+
+  }
+
+  componentDidMount() {
+  }
+
+  componentWillUnmount() {
+  }
+
+  render() {
+
+    return (
+      <View style={styles.container}>
+
+      </View>
+    );
+  }
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    flexDirection: 'column',
+    justifyContent: 'flex-start',
+    backgroundColor: TRC.TotoTheme.theme.COLOR_THEME,
+    paddingTop: 24,
+  },
+});
+```
+Et voilà! You have yourself a naked Toto App! 
