@@ -52,6 +52,7 @@ export default class HomeScreen extends Component<Props> {
     static navigationOptions = ({navigation}) => {
 
       return {
+        headerLeft: null,
         headerTitle: <TRC.TotoTitleBar
                         title='Toto ML Models'
                         color={TRC.TotoTheme.theme.COLOR_THEME}
